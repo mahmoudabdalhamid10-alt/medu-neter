@@ -21,6 +21,21 @@ This project was developed with [Kiro](https://kiro.dev) (agentic AI IDE/CLI):
 - Steering: [`.kiro/steering/product.md`](.kiro/steering/product.md) guides the agent's code style and product tone.
 - Kiro implemented the transliteration strip, phrase dictionary, and audio playback from the spec.
 
+## Run locally
+No install, no build step, no dependencies:
+
+1. Clone the repository: `git clone https://github.com/mahmoudabdalhamid10-alt/medu-neter.git`
+2. Open `index.html` in a modern browser (Chrome, Edge, Safari, Firefox), or serve the folder with `python3 -m http.server 8000` and open `http://localhost:8000`.
+
+The hieroglyph font is self-hosted in `fonts/`, so nothing loads from a CDN; the "Listen" button uses the browser's built-in Web Speech API.
+
+## Repository layout
+- `index.html`, `style.css`, `app.js` - the whole application (vanilla HTML/CSS/JS)
+- `fonts/` - self-hosted Noto Sans Egyptian Hieroglyphs subset
+- `.kiro/specs/medu-neter/` - Kiro spec: `requirements.md` (EARS), `design.md`, `tasks.md`
+- `.kiro/steering/product.md` - Kiro steering file (code style and product tone)
+- `LICENSE` - MIT
+
 ## Tech
 Vanilla HTML/CSS/JS. No frameworks, no build step, no dependencies, fully client-side.
 
